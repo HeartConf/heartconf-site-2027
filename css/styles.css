@@ -456,7 +456,7 @@ iframe.youtube {
 }
 
 .hero-box {
-  margin: var(--space-5) auto 0 auto;
+  margin: var(--space-4) auto 0 auto;
   position: relative;
   max-width: var(--space-12);
   padding: 0 var(--space-1);
@@ -475,15 +475,16 @@ iframe.youtube {
     margin: 0;
     padding: 0;
     .watermark {left:0;bottom:0;}
-  }
-  figure img {
-    top:0;
-    padding: 0;}
-  figure {
-    border: none;
-  }
-  figure:after {
-    background: none;
+    figure img {
+      top:0;
+      padding: 0;
+    }
+    figure {
+      border: none;
+    }
+    figure:after {
+      background: none;
+    }
   }
 }
 
